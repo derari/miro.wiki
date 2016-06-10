@@ -4,7 +4,7 @@
 
 * **db/api** defines database connection, syntax, statement, and result set interfaces
   * a syntax defines how to convert structured input into a string
-  * a connection creates statements from syntax input
+  * a connection creates statements that accept syntax input
   * a statement can be submitted to obtain a result set
 * **db/request** defines request composer and template interfaces and provides default implementations
   * a template is an immutable super-set of possible queries
